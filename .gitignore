@@ -1,0 +1,31 @@
+# Entorno virtual (ajusta el nombre si tu carpeta tiene otro)
+venv/
+env/
+
+# Archivos Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de migraciones (opcional: a veces sí se suben)
+myapp/migrations/__pycache__/
+myapp/migrations/*.pyc
+
+# Base de datos SQLite
+db.sqlite3
+
+# Archivos de logs y bases de datos locales
+*.log
+
+# Configuración local de Django
+*.env
+*.local
+
+# Archivos estáticos (a veces se generan y no se suben)
+staticfiles/
+static/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
