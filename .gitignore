@@ -8,8 +8,7 @@ __pycache__/
 *$py.class
 
 # Archivos de migraciones (opcional: a veces sí se suben)
-myapp/migrations/__pycache__/
-myapp/migrations/*.pyc
+*/migrations/__pycache__/
 
 # Base de datos SQLite
 db.sqlite3
@@ -19,7 +18,7 @@ db.sqlite3
 
 # Configuración local de Django
 *.env
-*.local
+*local*
 
 # Archivos estáticos (a veces se generan y no se suben)
 staticfiles/
